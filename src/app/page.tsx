@@ -25,7 +25,7 @@ const page = () => {
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <a
               href="vscode:extension/savegd.savegd"
-              className="bg-primary text-primary-foreground rounded-md px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90">
+              className="rounded-md border border-black/10 bg-white px-4 py-2 text-sm font-medium text-black shadow-sm transition-colors hover:bg-gray-100">
               Install Extension
             </a>
             <a
@@ -141,7 +141,7 @@ const page = () => {
         <div className="flex flex-wrap items-center gap-3">
           <a
             href="vscode:extension/savegd.savegd"
-            className="bg-primary text-primary-foreground rounded-md px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90">
+            className="rounded-md border border-black/10 bg-white px-4 py-2 text-sm font-medium text-black shadow-sm transition-colors hover:bg-gray-100">
             Install Extension
           </a>
           <Link
